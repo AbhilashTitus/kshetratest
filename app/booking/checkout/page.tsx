@@ -56,8 +56,7 @@ export default function CheckoutPage() {
 
                     if (verifyData.success) {
                         clearBooking();
-                        alert('Booking Confirmed! Check your dashboard.');
-                        router.push('/dashboard/customer');
+                        router.push(`/booking/success?bookingId=${data.bookingId}`);
                     } else {
                         alert('Payment verification failed.');
                     }

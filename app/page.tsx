@@ -29,11 +29,6 @@ export default function Home() {
                 Start Your Booking
               </Button>
             </Link>
-            <Link href="/track">
-              <Button variant="outline" size="lg" className="w-full sm:w-auto px-8 py-6 rounded-full text-lg border-white/20 text-white hover:bg-white/10">
-                Track Your Booking
-              </Button>
-            </Link>
           </div>
         </div>
 
